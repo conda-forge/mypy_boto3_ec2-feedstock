@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: mypy_boto3_ec2
-  version: "1.44.23"
+  version: "1.45.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 6b1d74f2eefe4379893386ae0ed9507d293feddf3f64d46b8b0a0cd75650a51c
+  sha256: 099f1b82251265362b5a98e617208c0dbc72f910884bfd4a40d5c5bcea8a60c1
 
 build:
   number: 0
